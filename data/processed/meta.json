@@ -1,0 +1,37 @@
+{
+  "building": 0,
+  "arms": [
+    "WAP156",
+    "WAP162",
+    "WAP051",
+    "WAP033",
+    "WAP014",
+    "WAP039",
+    "WAP036",
+    "WAP042",
+    "WAP452",
+    "WAP030"
+  ],
+  "scaler_min_dbm": -110.0,
+  "scaler_max_dbm": -33.0,
+  "floors": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "phones": [
+    13,
+    14
+  ],
+  "n_train": 3671,
+  "n_test": 1574,
+  "train_time": [
+    1369908924,
+    1371049080
+  ],
+  "test_time": [
+    1371049080,
+    1371056523
+  ]
+}
