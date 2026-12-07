@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Sanal ortam
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editör / işletim sistemi
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml

@@ -1,0 +1,13 @@
+# Satır sonlarını Windows / Linux arasında tutarlı tut
+* text=auto
+
+*.py text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.ipynb text eol=lf
+
+*.png binary
+
+# GitHub dil istatistiğinde notebook'ları Python say
+*.ipynb linguist-language=Python
