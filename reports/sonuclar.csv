@@ -1,0 +1,10 @@
+senaryo,algoritma,pismanlik,pismanlik_std,ort_odul,ort_dbm,en_iyi_secim_yuzde
+test - rastgele örnekleme,Rastgele,145.1,2.6,0.1839,-95.8,10.0
+test - rastgele örnekleme,ε-greedy (ε=0.05),43.4,30.5,0.2488,-90.8,46.0
+test - rastgele örnekleme,UCB1 (c=1.4),108.2,3.5,0.207,-94.1,19.0
+test - rastgele örnekleme,UCB1 (c=0.1),26.0,21.8,0.2595,-90.0,55.8
+test - zaman sırası,ε-greedy (ε=0.05),,,0.3202,-85.3,
+test - zaman sırası,UCB1 (c=0.1),,,0.2717,-89.1,
+test - zaman sırası,SW-UCB (w=200),,,0.4995,-71.5,
+test - kat bağlamı,UCB1 (kat bilgisi yok),118.3,23.8,0.2595,-90.0,25.4
+test - kat bağlamı,Kat bazlı UCB,34.4,17.9,0.3135,-85.9,50.5

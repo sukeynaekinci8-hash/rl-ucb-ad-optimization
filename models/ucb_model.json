@@ -1,0 +1,43 @@
+{
+  "algoritma": "UCB1",
+  "c": 0.1,
+  "epsilon_karsilastirma": 0.05,
+  "sw_pencere": 200,
+  "kollar": [
+    "WAP156",
+    "WAP162",
+    "WAP051",
+    "WAP033",
+    "WAP014",
+    "WAP039",
+    "WAP036",
+    "WAP042",
+    "WAP452",
+    "WAP030"
+  ],
+  "tahmini_ort_odul": {
+    "WAP156": 0.2082,
+    "WAP162": 0.0,
+    "WAP051": 0.0,
+    "WAP033": 0.0,
+    "WAP014": 0.1367,
+    "WAP039": 0.0,
+    "WAP036": 0.0,
+    "WAP042": 0.0597,
+    "WAP452": 0.099,
+    "WAP030": 0.0
+  },
+  "secim_sayisi": {
+    "WAP156": 3629,
+    "WAP162": 2,
+    "WAP051": 2,
+    "WAP033": 2,
+    "WAP014": 17,
+    "WAP039": 2,
+    "WAP036": 2,
+    "WAP042": 5,
+    "WAP452": 8,
+    "WAP030": 2
+  },
+  "onerilen_erisim_noktasi": "WAP156"
+}
