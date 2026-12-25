@@ -186,3 +186,11 @@ class PerContextUCB:
 
     def update(self, ctx, arm, reward):
         self.models[ctx].update(arm, reward)
+
+
+class RoundRobin(Agent):
+    """Sırayla dağıtım: yük dengeleyicilerin klasik varsayılanı. Hiç öğrenmez."""
+    name = "Round-robin"
+
+    def select(self):
+        return int(self.t % self.n_arms)

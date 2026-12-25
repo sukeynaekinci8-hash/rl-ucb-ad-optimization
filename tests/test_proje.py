@@ -113,3 +113,31 @@ def test_one_hot_kodlama(sahte_ham_veri):
     train, test, meta = vi.build_dataset(sahte_ham_veri)
     floor_cols = [f"FLOOR_{f}" for f in meta["floors"]]
     assert (train[floor_cols].sum(axis=1) == 1).all()
+
+
+# ---------------- 6. madde simülasyon ortamları ----------------
+from src.environments import ChannelEnv, RouteEnv
+
+
+def test_kanal_ortami_degisim_noktasi():
+    env = ChannelEnv([0.2, 0.5, 0.8], change_points=[10], phases=[[0.9, 0.1, 0.1]], seed=0)
+    assert env.optimal_arm() == 2
+    for _ in range(11):
+        env.pull(0)
+    assert env.optimal_arm() == 0
+    env.reset()
+    assert env.optimal_arm() == 2
+
+
+def test_ucb_bilissel_radyoda_en_iyi_kanali_bulur():
+    res = run_experiment(lambda s: UCB1(4, c=0.5, seed=s),
+                         lambda s: ChannelEnv([0.3, 0.5, 0.8, 0.4], seed=s), T=3000, runs=3)
+    assert res.optimal_rate[:, -500:].mean() > 0.9
+
+
+def test_sunucu_odulleri_ve_en_hizli_sunucu():
+    env = RouteEnv([100, 40, 70], seed=0)
+    rewards = [env.pull(i % 3) for i in range(300)]
+    assert min(rewards) >= 0.0 and max(rewards) <= 1.0
+    assert env.optimal_arm() == 1
+    assert abs(env.to_latency(env.to_reward(55.0)) - 55.0) < 1e-9
